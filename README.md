@@ -1,9 +1,5 @@
 # Oikos
 
-*Oikos* (οἶκος) es "casa" en griego; de *oikonomía*, la regla de la casa, viene "economía".
-
-App de finanzas personales para Android. Acá solo se publican las versiones para instalar: el código no está en este repositorio.
-
 ## Instalar y actualizar
 
 **Con Obtainium (avisa y actualiza solo):**
