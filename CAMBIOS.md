@@ -2,6 +2,15 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.3 (17/12/2026)
+
+- Antes de guardar un gasto, la app dice de dónde sale la plata, si es esencial u ocio y cuánto te queda en la semana.
+- "Tope" ahora se llama "límite por semana", y se explica que no es plata guardada.
+- Las categorías se ven separadas en Esenciales y Ocio. Hay una nueva, "Comida al paso", para lo que comprás en la calle y podía esperar.
+- Inicio explica por qué cambió lo que necesitás desde ayer.
+- Los gastos fijos tienen un lápiz para editarlos. Si un monto parece muy chico, pregunta si faltan los miles, y corregir un error ya no cuenta como aumento.
+- La próxima fecha de un gasto fijo se muestra con palabras, y avisa si queda muy lejos.
+
 ## 0.4.2 (17/12/2026)
 
 - Al empezar se pueden cargar los gastos fijos: alquiler, servicios, terapia, SUBE, compras del mes y lo que se repita, cada mes o cada tantas semanas.
