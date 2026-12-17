@@ -2,6 +2,10 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.4 (17/12/2026)
+
+- En el celu, el botón de volver cierra la ventana abierta o te lleva a Inicio, en vez de cerrar la app.
+
 ## 0.4.3 (17/12/2026)
 
 - Antes de guardar un gasto, la app dice de dónde sale la plata, si es esencial u ocio y cuánto te queda en la semana.
