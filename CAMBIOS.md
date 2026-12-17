@@ -2,7 +2,12 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
-## 0.4.0
+## 0.4.1 (17/12/2026)
+
+- "Es para varias semanas" al anotar un gasto: una compra grande se reparte en el tope de esas semanas, en vez de contar toda en una. Sirve también con tarjeta y en los atajos.
+- La bienvenida explica mejor qué poner en los topes y deja escribirlos por mes.
+
+## 0.4.0 (17/12/2026)
 
 - Bienvenida más clara: pide cuánto querés gastar por semana, para que la app no arranque diciendo que podés gastar $0.
 - Si falta elegir un tope semanal, Inicio lo avisa.
