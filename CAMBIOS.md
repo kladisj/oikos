@@ -1,0 +1,50 @@
+# Cambios
+
+Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
+
+## 0.4.0
+
+- Bienvenida más clara: pide cuánto querés gastar por semana, para que la app no arranque diciendo que podés gastar $0.
+- Si falta elegir un tope semanal, Inicio lo avisa.
+- Recordatorios a elección en Ajustes: suave (aparece en Inicio), estricto (hay que completarlo) o ninguno. Quien ya usaba la app sigue en estricto.
+- Inversiones explica paso a paso cómo bajar los movimientos de IOL y Balanz e importarlos.
+- "¿Un problema o una idea?" en Ajustes, con la versión de la app.
+
+## 0.3.5 (16/12/2026)
+
+- Tres widgets para la pantalla de inicio: puedo gastar, esta semana y próximos pagos.
+- Avisos con la app cerrada, también de los vencimientos.
+- "Me lo perdonaron" para las deudas que te dejan pasar y "Perdonar lo que falta" para las que dejás pasar vos.
+- Atajos para los gastos que se repiten.
+- Ficha de cada persona.
+- Las compras con tarjeta cuentan para el tope de la semana.
+
+## 0.3.4 (16/12/2026)
+
+- Dividir gastos entre varios (pagué yo, junto yo o cada uno le paga), también con tarjeta de crédito.
+- Lo que te devuelven ya no cuenta como ingreso.
+- Menú de abajo más bajo en el celu.
+
+## 0.3.3 (15/12/2026)
+
+- "Esta vez no voy", para cancelar una sola fecha en los pagos de cada tantas semanas.
+
+## 0.3.2 (15/12/2026)
+
+- Gráficos sin menú de copiar en el celu.
+- Tema claro u oscuro en Ajustes.
+
+## 0.3.1 (15/12/2026)
+
+- Animaciones y gráfico de cuotas.
+- Botón para ocultar la plata.
+- Arreglos de pantalla en el celu.
+
+## 0.3.0 (15/12/2026)
+
+- Sincronizar con un archivo (como KeePass).
+- Ícono nuevo y arreglos de sincronización.
+
+## 0.2.0 (14/12/2026)
+
+- Primera versión publicada: finanzas, inversiones y sincronización con Google Drive.
