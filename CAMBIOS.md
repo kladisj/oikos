@@ -2,6 +2,12 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.2 (17/12/2026)
+
+- Al empezar se pueden cargar los gastos fijos: alquiler, servicios, terapia, SUBE, compras del mes y lo que se repita, cada mes o cada tantas semanas.
+- También la tarjeta: las compras en cuotas que todavía se están pagando y cuánto viene en el próximo resumen.
+- Se explica mejor la diferencia entre gastos fijos, esenciales y ocio. "Servicios y suscripciones" ahora se llama "Gastos fijos".
+
 ## 0.4.1 (17/12/2026)
 
 - "Es para varias semanas" al anotar un gasto: una compra grande se reparte en el tope de esas semanas, en vez de contar toda en una. Sirve también con tarjeta y en los atajos.
