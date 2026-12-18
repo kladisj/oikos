@@ -2,6 +2,11 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.5 (17/12/2026)
+
+- En Inicio, lo que podés gastar esta semana se ve separado en esenciales y ocio, cada uno con su barra. Si el ocio está en cero, explica que se libera cuando cubras los 30 días.
+- La tarjeta de lo que falta para cubrir 30 días dice cuánto se achicó (o creció) en una semana.
+
 ## 0.4.4 (17/12/2026)
 
 - En el celu, el botón de volver cierra la ventana abierta o te lleva a Inicio, en vez de cerrar la app.
