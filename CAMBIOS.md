@@ -2,6 +2,10 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.6 (19/12/2026)
+
+- Al tocar "Me pagó", si te dieron un poco menos de lo que te debían, podés perdonar lo que falta ahí mismo y la deuda queda como "Pagó".
+
 ## 0.4.5 (17/12/2026)
 
 - En Inicio, lo que podés gastar esta semana se ve separado en esenciales y ocio, cada uno con su barra. Si el ocio está en cero, explica que se libera cuando cubras los 30 días.
