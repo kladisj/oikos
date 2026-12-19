@@ -2,6 +2,12 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.7 (19/12/2026)
+
+- Al tocar "Me pagó", también podés perdonar todo lo que queda de la deuda, sin anotar plata que no entró.
+- Si alguien paga de más una suscripción compartida, lo que sobra salda los meses anteriores que debía. Al anotar el pago podés elegir "Solo este mes" o "Con lo de antes".
+- El mensaje para cobrar ya no reclama meses que se saldaron con un pago de más.
+
 ## 0.4.6 (19/12/2026)
 
 - Al tocar "Me pagó", si te dieron un poco menos de lo que te debían, podés perdonar lo que falta ahí mismo y la deuda queda como "Pagó".
