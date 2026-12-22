@@ -2,6 +2,17 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.9 (22/12/2026)
+
+- Al borrar una deuda o un gasto dividido que ya tiene plata anotada, podés elegir si dejar esos movimientos o borrarlos también.
+- Los pagos y gastos en dólares guardan la cotización del día en que los anotás: una deuda ya pagada no vuelve a aparecer si baja el dólar.
+- Al reemplazar todos los datos con un archivo, avisa si estás sincronizando con otros dispositivos.
+- Devolver plata que te prestaron ya no cuenta como gasto, y una deuda pagada sin los centavos queda saldada.
+- Si cambiás cómo o cada cuánto pagás un gasto fijo, no se reclaman de nuevo los pagos viejos.
+- Editar una cuenta en rojo ya no le pone el saldo en cero.
+- La sincronización sube también lo que cambiás mientras está trabajando, y no se queda trabada si falla la conexión.
+- La app responde más rápido con mucho historial, y se corrigieron números cortados en los gráficos y otros detalles.
+
 ## 0.4.8 (22/12/2026)
 
 - El control de la semana y la carga del resumen de la tarjeta se pueden minimizar: podés recorrer la app, revisar tus movimientos o anotar algo, y después seguir donde estabas.
