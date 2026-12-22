@@ -2,6 +2,12 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.8 (22/12/2026)
+
+- El control de la semana y la carga del resumen de la tarjeta se pueden minimizar: podés recorrer la app, revisar tus movimientos o anotar algo, y después seguir donde estabas.
+- En el control, una diferencia de centavos en pesos ahora dice "Coincide" en vez de "Faltan $0".
+- Si falla la sincronización, se ve el motivo en vez de "[object Object]". En el celu hay un botón para volver a conectar con Google Drive.
+
 ## 0.4.7 (19/12/2026)
 
 - Al tocar "Me pagó", también podés perdonar todo lo que queda de la deuda, sin anotar plata que no entró.
