@@ -2,6 +2,12 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.10 (22/12/2026)
+
+- En Pagos, las compras con tarjeta que ya terminaste de pagar quedan aparte, plegadas en "Ya pagadas".
+- En Inicio, "Para cobrar" junta los meses de suscripciones en un solo renglón. El mensaje para cobrar sigue llevando el detalle.
+- Si querés anotar un pago y no tenés ninguna cuenta en pesos, la app te dice qué falta.
+
 ## 0.4.9 (22/12/2026)
 
 - Al borrar una deuda o un gasto dividido que ya tiene plata anotada, podés elegir si dejar esos movimientos o borrarlos también.
