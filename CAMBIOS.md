@@ -2,6 +2,11 @@
 
 Lo nuevo de cada versión de Oikos. `publicar-android.sh` usa la sección de la versión como notas.
 
+## 0.4.11 (28/12/2026)
+
+- Podés ver cuánto había en una cuenta al terminar cualquier día: ayer, hace una semana o la fecha que elijas, con un gráfico y lo que se movió ese día. En Inicio, tocá una de tus cuentas, o "Historial" en la plata que guardás de otros.
+- En Movimientos, "Cuánto había otro día" muestra lo mismo con todas las cuentas que podés gastar juntas.
+
 ## 0.4.10 (22/12/2026)
 
 - En Pagos, las compras con tarjeta que ya terminaste de pagar quedan aparte, plegadas en "Ya pagadas".
